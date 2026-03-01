@@ -13,7 +13,7 @@ public class Mandlebrot extends Thread {
     private static double xfactor;
     private static double yfactor;
 
-    // Pre-built color lookup table - built once, reused every frame
+    // Pre-built color lookup table - built once, reused every frame updated by claude
     private static final int COLOR_TABLE_SIZE = 2048;
     private static final int[] colorTable = buildColorTable();
 
